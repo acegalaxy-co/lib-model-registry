@@ -24,7 +24,7 @@
     },
     {
       "path": ".claude/hooks/pre-bash-gate.sh",
-      "sha256": "3713d56a3fe92e28f9116d52b757b17bada827289013a8a551393b58994ca4ec"
+      "sha256": "0daeabeb2fa11f17b9699c9df49490810b6f7b47fc2897c0da04b468211ac1ef"
     },
     {
       "path": ".claude/hooks/pre-commit-deploy-doc.sh",
@@ -40,7 +40,7 @@
     },
     {
       "path": ".claude/hooks/pre-edit-orchestrator-gate.sh",
-      "sha256": "fd829e17d75c8ae986ee94e81f55087d74632289ee778c6b753b8a4df81b363a"
+      "sha256": "306be2616702447469b17d9f76ed66b7ab45be31af65da942eaedaba1408b483"
     },
     {
       "path": ".claude/hooks/pre-edit-service-alert-gate.sh",
@@ -60,7 +60,7 @@
     },
     {
       "path": ".claude/hooks/subagent-stop-record.sh",
-      "sha256": "26ea1a0ec9b298cd3f3987ce9c21b52aa9925cef1eff073474f2c136d24970f8"
+      "sha256": "9b3e4066cd727cd9a52a86f742b65bc19ae4fb054c89274513be4bdf93e115ac"
     },
     {
       "path": ".claude/rules/project/harness-vars.md",
